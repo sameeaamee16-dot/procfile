@@ -1,0 +1,2 @@
+2026-06-02 23:44:26 | INFO | __main__ | MySQL connected. Trade history persistence is active.
+2026-06-02 23:44:26 | INFO | __main__ | Restored 122 closed trade(s) from MySQL for stats and auto-upgrade history.
